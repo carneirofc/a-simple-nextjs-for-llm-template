@@ -1,5 +1,10 @@
 # a-simple-nextjs-for-llm-template
 
+[![CI](https://github.com/carneirofc/a-simple-nextjs-for-llm-template/actions/workflows/ci.yml/badge.svg?branch=develop)](https://github.com/carneirofc/a-simple-nextjs-for-llm-template/actions/workflows/ci.yml)
+![Next.js 16](https://img.shields.io/badge/Next.js%2016-000000?logo=nextdotjs&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
+![node: 20.9+](https://img.shields.io/badge/node-20.9%2B-5FA04E?logo=nodedotjs&logoColor=white)
+
 Minimal, opinionated Next.js 16 starter built for LLM-assisted development. Rules for agents live in [AGENTS.md](AGENTS.md).
 
 ## Quick start
