@@ -7,6 +7,20 @@
 
 Minimal, opinionated Next.js 16 starter built for LLM-assisted development. Rules for agents live in [AGENTS.md](AGENTS.md).
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/screenshots/notes-dark.webp">
+  <img src="docs/screenshots/notes-light.webp" width="640" alt="The example feature: a form that adds a note, a table of four notes and a language switch">
+</picture>
+
+The app comes with one small feature, notes, for an agent to copy: a validated form, a table, server actions, a database table and tests, in two languages with a light and a dark theme.
+
+## What is in it
+
+- **App:** Next.js 16 (App Router), React 19, strict TypeScript, Tailwind CSS v4 and Radix Primitives.
+- **Data:** Drizzle ORM on Postgres, with an embedded PGlite database in development. Zod schemas define the types.
+- **State and forms:** TanStack Query, Form and Table.
+- **Limits for agents:** Biome rules on file, function and complexity size, so generated code stays small enough to review.
+
 ## Quick start
 
 ```sh

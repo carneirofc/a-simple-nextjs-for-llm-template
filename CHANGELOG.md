@@ -18,6 +18,7 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) · Versioning: 
 - Cross-platform Git hooks via Lefthook (installed by `pnpm install`): pre-commit Biome autofix + related Vitest tests on staged files, commit-msg commitlint (Conventional Commits, no `Co-Authored-By`), pre-push typecheck + tests. CI also lints commit messages.
 - Internationalisation (English + Brazilian Portuguese (`pt-BR`)) on Next 16 primitives, no new dependencies: locale-prefixed routes under `src/app/[lang]/`, `src/proxy.ts` redirects via `NEXT_LOCALE` cookie → `Accept-Language`, type-checked dictionaries, `next/root-params` `getDictionary()`, `LocaleSwitcher`, `interpolate()` and `formatDateTime()` helpers, localized 404/error pages and metadata. Rules in `src/i18n/AGENTS.md`.
 - The README starts with badges.
+- The README shows the example feature and lists what the template contains.
 
 ### Changed
 - `TextInput` renders its label via the shared `Label` primitive.
